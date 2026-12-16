@@ -1,0 +1,77 @@
+{
+  "model": "Logistic regression",
+  "candidate": "C=10",
+  "cv_roc_auc": 0.8503182228658419,
+  "cv_roc_auc_std": 0.01292172366880503,
+  "threshold": 0.36,
+  "oof_f1": 0.6383369000305716,
+  "calibration": {
+    "original_oof_brier": 0.13293727158994428,
+    "sigmoid_oof_brier": 0.1329130901384222,
+    "already_calibrated": false,
+    "use_sigmoid": false
+  },
+  "test": {
+    "accuracy": 0.7821149751596878,
+    "balanced_accuracy": 0.7586259009532667,
+    "precision": 0.572354211663067,
+    "recall": 0.7085561497326203,
+    "f1": 0.6332138590203107,
+    "roc_auc": 0.8464775633573587,
+    "average_precision": 0.6609188540981711,
+    "pr_auc": 0.6600855318275749,
+    "specificity": 0.808695652173913,
+    "mcc": 0.4862637830988175,
+    "brier": 0.13530588181835992,
+    "tn": 837,
+    "fp": 198,
+    "fn": 109,
+    "tp": 265,
+    "train_seconds": 0.037139899999601766,
+    "inference_seconds": 0.00995199999306351
+  },
+  "uncertainty": {
+    "method": "stratified percentile bootstrap",
+    "repeats": 1000,
+    "seed": 42,
+    "limits_95": {
+      "roc_auc": [
+        0.824946233434085,
+        0.8666045364127205
+      ],
+      "precision": [
+        0.5391299751815424,
+        0.6085993105277114
+      ],
+      "recall": [
+        0.660427807486631,
+        0.7540106951871658
+      ],
+      "f1": [
+        0.5999940968122787,
+        0.6666666666666666
+      ]
+    }
+  },
+  "profile_sensitivity": {
+    "matching_holdout_rows": 13,
+    "unmatched_holdout_rows": 1396,
+    "unmatched_metrics": {
+      "accuracy": 0.7829512893982808,
+      "balanced_accuracy": 0.7598618271754011,
+      "precision": 0.5698689956331878,
+      "recall": 0.7111716621253406,
+      "f1": 0.6327272727272727,
+      "roc_auc": 0.8469652555455813,
+      "average_precision": 0.6599023441466605,
+      "pr_auc": 0.6590322071056953,
+      "specificity": 0.8085519922254616,
+      "mcc": 0.4872805141925108,
+      "brier": 0.13449947625945854,
+      "tn": 832,
+      "fp": 197,
+      "fn": 106,
+      "tp": 261
+    }
+  }
+}

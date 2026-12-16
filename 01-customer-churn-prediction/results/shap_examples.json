@@ -1,0 +1,55 @@
+{
+  "unit": "log-odds",
+  "examples": {
+    "Higher": {
+      "baseline": -1.3652867386109957,
+      "probability": 0.9011436910219394,
+      "contributions": {
+        "MonthlyCharges": -2.050411311155962,
+        "tenure": 1.528852812752968,
+        "InternetService": 1.1638979966208494,
+        "StreamingMovies": 0.5797010601076298,
+        "StreamingTV": 0.576441194872793,
+        "Contract": 0.4876197813731758,
+        "MultipleLines": 0.43173647719939295,
+        "DeviceProtection": 0.26388149891098306,
+        "PaymentMethod": 0.21435843356090312,
+        "TotalCharges": 0.15845603666395383,
+        "Dependents": -0.14702574487996092,
+        "PaperlessBilling": 0.10736108525188849,
+        "TechSupport": 0.0919927363483876,
+        "PhoneService": 0.08450415696360056,
+        "OnlineSecurity": 0.07898366653997257,
+        "SeniorCitizen": -0.0432048909734898,
+        "OnlineBackup": 0.031231141844955554,
+        "Partner": 0.02771523839080095,
+        "gender": -0.010807278731152614
+      }
+    },
+    "Lower": {
+      "baseline": -1.3652867386109957,
+      "probability": 0.005646515681772965,
+      "contributions": {
+        "MonthlyCharges": 2.946898383685008,
+        "Contract": -1.2387327428886916,
+        "InternetService": -0.7708706137559831,
+        "DeviceProtection": -0.5957624343505611,
+        "OnlineSecurity": -0.5881432957752426,
+        "TechSupport": -0.5803657334244002,
+        "StreamingTV": -0.5789653305904061,
+        "StreamingMovies": -0.5789330546969979,
+        "OnlineBackup": -0.572929172235635,
+        "tenure": -0.5709421301174558,
+        "MultipleLines": -0.2822791375451465,
+        "PaperlessBilling": -0.27607136207628463,
+        "Dependents": -0.14702574487996092,
+        "PaymentMethod": -0.1248272784386552,
+        "PhoneService": 0.08450415696360056,
+        "TotalCharges": 0.07198084995270533,
+        "SeniorCitizen": -0.0432048909734898,
+        "Partner": 0.02771523839080095,
+        "gender": 0.012186931335129547
+      }
+    }
+  }
+}

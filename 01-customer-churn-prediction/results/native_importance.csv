@@ -1,0 +1,283 @@
+model,measure,feature,value
+Logistic regression,coefficient,continuous__tenure,0.2160562165806074
+Logistic regression,coefficient,continuous__MonthlyCharges,-1.8254070227355745
+Logistic regression,coefficient,continuous__TotalCharges,-0.16148567941847886
+Logistic regression,coefficient,log__tenure,-0.8720744363098354
+Logistic regression,coefficient,category__gender_Female,-0.21043884074173197
+Logistic regression,coefficient,category__gender_Male,-0.1874446306754498
+Logistic regression,coefficient,category__SeniorCitizen_0,-0.2760933267326848
+Logistic regression,coefficient,category__SeniorCitizen_1,-0.12179014468450691
+Logistic regression,coefficient,category__Partner_No,-0.22460399347784948
+Logistic regression,coefficient,category__Partner_Yes,-0.1732794779393292
+Logistic regression,coefficient,category__Dependents_No,-0.09960001619511344
+Logistic regression,coefficient,category__Dependents_Yes,-0.29828345522208766
+Logistic regression,coefficient,category__PhoneService_No,-0.480622258920596
+Logistic regression,coefficient,category__PhoneService_Yes,0.08273878750340771
+Logistic regression,coefficient,category__MultipleLines_No,-0.31563841362055955
+Logistic regression,coefficient,category__MultipleLines_No phone service,-0.480622258920596
+Logistic regression,coefficient,category__MultipleLines_Yes,0.39837720112397984
+Logistic regression,coefficient,category__InternetService_DSL,-1.151862487135971
+Logistic regression,coefficient,category__InternetService_Fiber optic,1.3443738130478136
+Logistic regression,coefficient,category__InternetService_No,-0.590394797329019
+Logistic regression,coefficient,category__OnlineSecurity_No,0.1157791609256585
+Logistic regression,coefficient,category__OnlineSecurity_No internet service,-0.590394797329019
+Logistic regression,coefficient,category__OnlineSecurity_Yes,0.07673216498619612
+Logistic regression,coefficient,category__OnlineBackup_No,0.013765516751571618
+Logistic regression,coefficient,category__OnlineBackup_No internet service,-0.590394797329019
+Logistic regression,coefficient,category__OnlineBackup_Yes,0.17874580916027452
+Logistic regression,coefficient,category__DeviceProtection_No,-0.07673781002068367
+Logistic regression,coefficient,category__DeviceProtection_No internet service,-0.590394797329019
+Logistic regression,coefficient,category__DeviceProtection_Yes,0.26924913593252514
+Logistic regression,coefficient,category__TechSupport_No,0.08196367244376884
+Logistic regression,coefficient,category__TechSupport_No internet service,-0.590394797329019
+Logistic regression,coefficient,category__TechSupport_Yes,0.11054765346806097
+Logistic regression,coefficient,category__StreamingTV_No,-0.3725004022223621
+Logistic regression,coefficient,category__StreamingTV_No internet service,-0.590394797329019
+Logistic regression,coefficient,category__StreamingTV_Yes,0.56501172813418
+Logistic regression,coefficient,category__StreamingMovies_No,-0.3757279915637765
+Logistic regression,coefficient,category__StreamingMovies_No internet service,-0.590394797329019
+Logistic regression,coefficient,category__StreamingMovies_Yes,0.5682393174756086
+Logistic regression,coefficient,category__Contract_Month-to-month,0.6884845829010472
+Logistic regression,coefficient,category__Contract_One year,-0.048500112957451436
+Logistic regression,coefficient,category__Contract_Two year,-1.0378679413608203
+Logistic regression,coefficient,category__PaperlessBilling_No,-0.3906579593726776
+Logistic regression,coefficient,category__PaperlessBilling_Yes,-0.007225512044504447
+Logistic regression,coefficient,category__PaymentMethod_Bank transfer (automatic),-0.183077344158401
+Logistic regression,coefficient,category__PaymentMethod_Credit card (automatic),-0.19948356532238568
+Logistic regression,coefficient,category__PaymentMethod_Electronic check,0.15610836784115734
+Logistic regression,coefficient,category__PaymentMethod_Mailed check,-0.1714309297775642
+XGBoost,tree_importance,continuous__tenure,0.0313573032617569
+XGBoost,tree_importance,continuous__MonthlyCharges,0.014234326779842377
+XGBoost,tree_importance,continuous__TotalCharges,0.021745897829532623
+XGBoost,tree_importance,log__tenure,0.0
+XGBoost,tree_importance,category__gender_Female,0.0
+XGBoost,tree_importance,category__gender_Male,0.0
+XGBoost,tree_importance,category__SeniorCitizen_0,0.005136219784617424
+XGBoost,tree_importance,category__SeniorCitizen_1,0.0
+XGBoost,tree_importance,category__Partner_No,0.0
+XGBoost,tree_importance,category__Partner_Yes,0.0
+XGBoost,tree_importance,category__Dependents_No,0.007427320349961519
+XGBoost,tree_importance,category__Dependents_Yes,0.0
+XGBoost,tree_importance,category__PhoneService_No,0.0012752022594213486
+XGBoost,tree_importance,category__PhoneService_Yes,0.0
+XGBoost,tree_importance,category__MultipleLines_No,0.011592485010623932
+XGBoost,tree_importance,category__MultipleLines_No phone service,0.0
+XGBoost,tree_importance,category__MultipleLines_Yes,0.0
+XGBoost,tree_importance,category__InternetService_DSL,0.003653793130069971
+XGBoost,tree_importance,category__InternetService_Fiber optic,0.0873512253165245
+XGBoost,tree_importance,category__InternetService_No,0.020850203931331635
+XGBoost,tree_importance,category__OnlineSecurity_No,0.08612644672393799
+XGBoost,tree_importance,category__OnlineSecurity_No internet service,0.0
+XGBoost,tree_importance,category__OnlineSecurity_Yes,0.0
+XGBoost,tree_importance,category__OnlineBackup_No,0.01619703136384487
+XGBoost,tree_importance,category__OnlineBackup_No internet service,0.0
+XGBoost,tree_importance,category__OnlineBackup_Yes,0.0
+XGBoost,tree_importance,category__DeviceProtection_No,0.0
+XGBoost,tree_importance,category__DeviceProtection_No internet service,0.0
+XGBoost,tree_importance,category__DeviceProtection_Yes,0.0
+XGBoost,tree_importance,category__TechSupport_No,0.11288432776927948
+XGBoost,tree_importance,category__TechSupport_No internet service,0.0
+XGBoost,tree_importance,category__TechSupport_Yes,0.004457004368305206
+XGBoost,tree_importance,category__StreamingTV_No,0.0
+XGBoost,tree_importance,category__StreamingTV_No internet service,0.0
+XGBoost,tree_importance,category__StreamingTV_Yes,0.013620368205010891
+XGBoost,tree_importance,category__StreamingMovies_No,0.0
+XGBoost,tree_importance,category__StreamingMovies_No internet service,0.0
+XGBoost,tree_importance,category__StreamingMovies_Yes,0.013047737069427967
+XGBoost,tree_importance,category__Contract_Month-to-month,0.4079511761665344
+XGBoost,tree_importance,category__Contract_One year,0.023919524624943733
+XGBoost,tree_importance,category__Contract_Two year,0.030336905270814896
+XGBoost,tree_importance,category__PaperlessBilling_No,0.019668281078338623
+XGBoost,tree_importance,category__PaperlessBilling_Yes,0.0
+XGBoost,tree_importance,category__PaymentMethod_Bank transfer (automatic),0.0
+XGBoost,tree_importance,category__PaymentMethod_Credit card (automatic),0.0
+XGBoost,tree_importance,category__PaymentMethod_Electronic check,0.06716727465391159
+XGBoost,tree_importance,category__PaymentMethod_Mailed check,0.0
+LightGBM,tree_importance,continuous__tenure,100.0
+LightGBM,tree_importance,continuous__MonthlyCharges,49.0
+LightGBM,tree_importance,continuous__TotalCharges,50.0
+LightGBM,tree_importance,log__tenure,0.0
+LightGBM,tree_importance,category__gender_Female,2.0
+LightGBM,tree_importance,category__gender_Male,0.0
+LightGBM,tree_importance,category__SeniorCitizen_0,7.0
+LightGBM,tree_importance,category__SeniorCitizen_1,0.0
+LightGBM,tree_importance,category__Partner_No,0.0
+LightGBM,tree_importance,category__Partner_Yes,0.0
+LightGBM,tree_importance,category__Dependents_No,8.0
+LightGBM,tree_importance,category__Dependents_Yes,0.0
+LightGBM,tree_importance,category__PhoneService_No,0.0
+LightGBM,tree_importance,category__PhoneService_Yes,0.0
+LightGBM,tree_importance,category__MultipleLines_No,20.0
+LightGBM,tree_importance,category__MultipleLines_No phone service,0.0
+LightGBM,tree_importance,category__MultipleLines_Yes,0.0
+LightGBM,tree_importance,category__InternetService_DSL,6.0
+LightGBM,tree_importance,category__InternetService_Fiber optic,17.0
+LightGBM,tree_importance,category__InternetService_No,6.0
+LightGBM,tree_importance,category__OnlineSecurity_No,15.0
+LightGBM,tree_importance,category__OnlineSecurity_No internet service,0.0
+LightGBM,tree_importance,category__OnlineSecurity_Yes,0.0
+LightGBM,tree_importance,category__OnlineBackup_No,9.0
+LightGBM,tree_importance,category__OnlineBackup_No internet service,0.0
+LightGBM,tree_importance,category__OnlineBackup_Yes,0.0
+LightGBM,tree_importance,category__DeviceProtection_No,0.0
+LightGBM,tree_importance,category__DeviceProtection_No internet service,0.0
+LightGBM,tree_importance,category__DeviceProtection_Yes,0.0
+LightGBM,tree_importance,category__TechSupport_No,13.0
+LightGBM,tree_importance,category__TechSupport_No internet service,0.0
+LightGBM,tree_importance,category__TechSupport_Yes,1.0
+LightGBM,tree_importance,category__StreamingTV_No,3.0
+LightGBM,tree_importance,category__StreamingTV_No internet service,0.0
+LightGBM,tree_importance,category__StreamingTV_Yes,5.0
+LightGBM,tree_importance,category__StreamingMovies_No,1.0
+LightGBM,tree_importance,category__StreamingMovies_No internet service,0.0
+LightGBM,tree_importance,category__StreamingMovies_Yes,8.0
+LightGBM,tree_importance,category__Contract_Month-to-month,21.0
+LightGBM,tree_importance,category__Contract_One year,0.0
+LightGBM,tree_importance,category__Contract_Two year,25.0
+LightGBM,tree_importance,category__PaperlessBilling_No,18.0
+LightGBM,tree_importance,category__PaperlessBilling_Yes,0.0
+LightGBM,tree_importance,category__PaymentMethod_Bank transfer (automatic),0.0
+LightGBM,tree_importance,category__PaymentMethod_Credit card (automatic),0.0
+LightGBM,tree_importance,category__PaymentMethod_Electronic check,16.0
+LightGBM,tree_importance,category__PaymentMethod_Mailed check,0.0
+Linear SVM,coefficient,continuous__tenure,0.17086904913217793
+Linear SVM,coefficient,continuous__MonthlyCharges,0.1158890174479865
+Linear SVM,coefficient,continuous__TotalCharges,-0.21623244319843626
+Linear SVM,coefficient,log__tenure,-0.3034006906099529
+Linear SVM,coefficient,category__gender_Female,-0.04168606893463
+Linear SVM,coefficient,category__gender_Male,-0.04089487132550839
+Linear SVM,coefficient,category__SeniorCitizen_0,-0.07678249449847112
+Linear SVM,coefficient,category__SeniorCitizen_1,-0.005798445761712041
+Linear SVM,coefficient,category__Partner_No,-0.051910180481807525
+Linear SVM,coefficient,category__Partner_Yes,-0.030670759778374013
+Linear SVM,coefficient,category__Dependents_No,-0.007388361494593391
+Linear SVM,coefficient,category__Dependents_Yes,-0.07519257876558584
+Linear SVM,coefficient,category__PhoneService_No,-0.002312434532141097
+Linear SVM,coefficient,category__PhoneService_Yes,-0.08026850572805605
+Linear SVM,coefficient,category__MultipleLines_No,-0.10828303022414919
+Linear SVM,coefficient,category__MultipleLines_No phone service,-0.002312434532141097
+Linear SVM,coefficient,category__MultipleLines_Yes,0.02801452449613965
+Linear SVM,coefficient,category__InternetService_DSL,-0.16122163981541277
+Linear SVM,coefficient,category__InternetService_Fiber optic,0.13175492340853118
+Linear SVM,coefficient,category__InternetService_No,-0.05311422385329235
+Linear SVM,coefficient,category__OnlineSecurity_No,0.04903173354710579
+Linear SVM,coefficient,category__OnlineSecurity_No internet service,-0.05311422385329235
+Linear SVM,coefficient,category__OnlineSecurity_Yes,-0.07849844995395758
+Linear SVM,coefficient,category__OnlineBackup_No,0.017094786141052972
+Linear SVM,coefficient,category__OnlineBackup_No internet service,-0.05311422385329235
+Linear SVM,coefficient,category__OnlineBackup_Yes,-0.04656150254790387
+Linear SVM,coefficient,category__DeviceProtection_No,-0.009381305840515502
+Linear SVM,coefficient,category__DeviceProtection_No internet service,-0.05311422385329235
+Linear SVM,coefficient,category__DeviceProtection_Yes,-0.020085410566313078
+Linear SVM,coefficient,category__TechSupport_No,0.04076408281221165
+Linear SVM,coefficient,category__TechSupport_No internet service,-0.05311422385329235
+Linear SVM,coefficient,category__TechSupport_Yes,-0.07023079921905798
+Linear SVM,coefficient,category__StreamingTV_No,-0.05758917653495682
+Linear SVM,coefficient,category__StreamingTV_No internet service,-0.05311422385329235
+Linear SVM,coefficient,category__StreamingTV_Yes,0.028122460128112953
+Linear SVM,coefficient,category__StreamingMovies_No,-0.06260442731988908
+Linear SVM,coefficient,category__StreamingMovies_No internet service,-0.05311422385329235
+Linear SVM,coefficient,category__StreamingMovies_Yes,0.033137710913040755
+Linear SVM,coefficient,category__Contract_Month-to-month,0.12566279781205025
+Linear SVM,coefficient,category__Contract_One year,-0.06210469508450407
+Linear SVM,coefficient,category__Contract_Two year,-0.14613904298768907
+Linear SVM,coefficient,category__PaperlessBilling_No,-0.10418521407576292
+Linear SVM,coefficient,category__PaperlessBilling_Yes,0.02160427381561696
+Linear SVM,coefficient,category__PaymentMethod_Bank transfer (automatic),-0.05409917897346312
+Linear SVM,coefficient,category__PaymentMethod_Credit card (automatic),-0.05431624798840899
+Linear SVM,coefficient,category__PaymentMethod_Electronic check,0.08359461999878408
+Linear SVM,coefficient,category__PaymentMethod_Mailed check,-0.057760133297029975
+Random forest,tree_importance,continuous__tenure,0.10517750448920386
+Random forest,tree_importance,continuous__MonthlyCharges,0.048186402922624105
+Random forest,tree_importance,continuous__TotalCharges,0.06058430532251153
+Random forest,tree_importance,log__tenure,0.1160679801192159
+Random forest,tree_importance,category__gender_Female,0.0036395716078935323
+Random forest,tree_importance,category__gender_Male,0.00307625875052401
+Random forest,tree_importance,category__SeniorCitizen_0,0.0016983738902070172
+Random forest,tree_importance,category__SeniorCitizen_1,0.002108390419566464
+Random forest,tree_importance,category__Partner_No,0.004084090184564417
+Random forest,tree_importance,category__Partner_Yes,0.002579656022666415
+Random forest,tree_importance,category__Dependents_No,0.0026797756864165414
+Random forest,tree_importance,category__Dependents_Yes,0.0022915693183438663
+Random forest,tree_importance,category__PhoneService_No,0.0011278641043047928
+Random forest,tree_importance,category__PhoneService_Yes,0.0011894333700373304
+Random forest,tree_importance,category__MultipleLines_No,0.004091911414501401
+Random forest,tree_importance,category__MultipleLines_No phone service,0.0012285040273443781
+Random forest,tree_importance,category__MultipleLines_Yes,0.006969736061439905
+Random forest,tree_importance,category__InternetService_DSL,0.02399041634946337
+Random forest,tree_importance,category__InternetService_Fiber optic,0.06749959194684195
+Random forest,tree_importance,category__InternetService_No,0.011603255323820744
+Random forest,tree_importance,category__OnlineSecurity_No,0.07942980503099371
+Random forest,tree_importance,category__OnlineSecurity_No internet service,0.009751892211520022
+Random forest,tree_importance,category__OnlineSecurity_Yes,0.014165231900516531
+Random forest,tree_importance,category__OnlineBackup_No,0.015603091263434643
+Random forest,tree_importance,category__OnlineBackup_No internet service,0.0055734822021820864
+Random forest,tree_importance,category__OnlineBackup_Yes,0.006062303677407656
+Random forest,tree_importance,category__DeviceProtection_No,0.015958459660295805
+Random forest,tree_importance,category__DeviceProtection_No internet service,0.003964174314681247
+Random forest,tree_importance,category__DeviceProtection_Yes,0.0015565603613930707
+Random forest,tree_importance,category__TechSupport_No,0.05618367552993332
+Random forest,tree_importance,category__TechSupport_No internet service,0.00477054799352085
+Random forest,tree_importance,category__TechSupport_Yes,0.010405432853241789
+Random forest,tree_importance,category__StreamingTV_No,0.004319601933685682
+Random forest,tree_importance,category__StreamingTV_No internet service,0.007583766079191489
+Random forest,tree_importance,category__StreamingTV_Yes,0.004252683808820847
+Random forest,tree_importance,category__StreamingMovies_No,0.003966659058187259
+Random forest,tree_importance,category__StreamingMovies_No internet service,0.007685544032751169
+Random forest,tree_importance,category__StreamingMovies_Yes,0.004182054977244596
+Random forest,tree_importance,category__Contract_Month-to-month,0.14584231081117055
+Random forest,tree_importance,category__Contract_One year,0.01584864674033119
+Random forest,tree_importance,category__Contract_Two year,0.038390682015794354
+Random forest,tree_importance,category__PaperlessBilling_No,0.008547155431644655
+Random forest,tree_importance,category__PaperlessBilling_Yes,0.008990988132824717
+Random forest,tree_importance,category__PaymentMethod_Bank transfer (automatic),0.0022823454572028033
+Random forest,tree_importance,category__PaymentMethod_Credit card (automatic),0.0026640311754555787
+Random forest,tree_importance,category__PaymentMethod_Electronic check,0.04999163105656219
+Random forest,tree_importance,category__PaymentMethod_Mailed check,0.0021526509585208515
+Decision tree,tree_importance,continuous__tenure,0.14791924636733955
+Decision tree,tree_importance,continuous__MonthlyCharges,0.03848261595830315
+Decision tree,tree_importance,continuous__TotalCharges,0.03308442985819976
+Decision tree,tree_importance,log__tenure,0.006701084214678923
+Decision tree,tree_importance,category__gender_Female,0.0
+Decision tree,tree_importance,category__gender_Male,0.0
+Decision tree,tree_importance,category__SeniorCitizen_0,0.004945919565189298
+Decision tree,tree_importance,category__SeniorCitizen_1,0.0
+Decision tree,tree_importance,category__Partner_No,0.0
+Decision tree,tree_importance,category__Partner_Yes,0.0
+Decision tree,tree_importance,category__Dependents_No,0.0022777852644091804
+Decision tree,tree_importance,category__Dependents_Yes,0.0
+Decision tree,tree_importance,category__PhoneService_No,0.0
+Decision tree,tree_importance,category__PhoneService_Yes,0.0
+Decision tree,tree_importance,category__MultipleLines_No,0.0
+Decision tree,tree_importance,category__MultipleLines_No phone service,0.0
+Decision tree,tree_importance,category__MultipleLines_Yes,0.0
+Decision tree,tree_importance,category__InternetService_DSL,0.0
+Decision tree,tree_importance,category__InternetService_Fiber optic,0.16443754823275078
+Decision tree,tree_importance,category__InternetService_No,0.0
+Decision tree,tree_importance,category__OnlineSecurity_No,0.008681986969532757
+Decision tree,tree_importance,category__OnlineSecurity_No internet service,0.0
+Decision tree,tree_importance,category__OnlineSecurity_Yes,0.0
+Decision tree,tree_importance,category__OnlineBackup_No,0.009264262844438985
+Decision tree,tree_importance,category__OnlineBackup_No internet service,0.0
+Decision tree,tree_importance,category__OnlineBackup_Yes,0.0
+Decision tree,tree_importance,category__DeviceProtection_No,0.0
+Decision tree,tree_importance,category__DeviceProtection_No internet service,0.0
+Decision tree,tree_importance,category__DeviceProtection_Yes,0.0
+Decision tree,tree_importance,category__TechSupport_No,0.021531343254497626
+Decision tree,tree_importance,category__TechSupport_No internet service,0.0
+Decision tree,tree_importance,category__TechSupport_Yes,0.0
+Decision tree,tree_importance,category__StreamingTV_No,0.0
+Decision tree,tree_importance,category__StreamingTV_No internet service,0.0
+Decision tree,tree_importance,category__StreamingTV_Yes,0.0
+Decision tree,tree_importance,category__StreamingMovies_No,0.0
+Decision tree,tree_importance,category__StreamingMovies_No internet service,0.0
+Decision tree,tree_importance,category__StreamingMovies_Yes,0.0025110843236257415
+Decision tree,tree_importance,category__Contract_Month-to-month,0.5176730572874522
+Decision tree,tree_importance,category__Contract_One year,0.002560431131395675
+Decision tree,tree_importance,category__Contract_Two year,0.00928460092756742
+Decision tree,tree_importance,category__PaperlessBilling_No,0.0
+Decision tree,tree_importance,category__PaperlessBilling_Yes,0.0
+Decision tree,tree_importance,category__PaymentMethod_Bank transfer (automatic),0.0
+Decision tree,tree_importance,category__PaymentMethod_Credit card (automatic),0.0
+Decision tree,tree_importance,category__PaymentMethod_Electronic check,0.028132221626735926
+Decision tree,tree_importance,category__PaymentMethod_Mailed check,0.0025123821738831697
