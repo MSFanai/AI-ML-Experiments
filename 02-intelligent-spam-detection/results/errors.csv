@@ -1,0 +1,3 @@
+actual,count,median_length,with_digit,with_exclamation,with_long_number
+ham,7,58.0,1,3,0
+spam,8,138.5,5,1,3

@@ -1,0 +1,143 @@
+{
+  "dataset": {
+    "url": "https://archive.ics.uci.edu/static/public/228/sms+spam+collection.zip",
+    "sha256": "1587ea43e58e82b14ff1f5425c88e17f8496bfcdb67a583dbff9eefaf9963ce3",
+    "rows": 5574,
+    "missing": 0,
+    "conflicting_keys": 0,
+    "raw_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "exact_repeats": 403,
+    "removed_including_normalized": 415,
+    "unique_counts": {
+      "ham": 4517,
+      "spam": 642
+    },
+    "train_counts": {
+      "ham": 3613,
+      "spam": 514
+    },
+    "test_counts": {
+      "ham": 904,
+      "spam": 128
+    }
+  },
+  "config": {
+    "seed": 42,
+    "test_size": 0.2,
+    "folds": 5,
+    "selection": "mean spam F1, then precision",
+    "calibration": "out-of-fold sigmoid",
+    "classifier": {
+      "C": 1,
+      "class_weight": "balanced",
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 100,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "liblinear",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "vectorizers": {
+      "word": {
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "token_pattern": "\\w+|[^\\w\\s]",
+        "min_df": 2,
+        "sublinear_tf": true
+      },
+      "char": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "min_df": 2,
+        "sublinear_tf": true
+      }
+    }
+  },
+  "model_type": "LogisticRegression",
+  "winner": {
+    "model": "Logistic regression / C=1 / balanced",
+    "features": "words+chars",
+    "accuracy": 0.9910335314403111,
+    "precision": 0.9801317730317605,
+    "recall": 0.9474585950885208,
+    "f1": 0.9634343145239974,
+    "macro_f1": 0.9791622360108445,
+    "f1_sd": 0.014032134652387179
+  },
+  "refit_seconds": 0.4545187999610789,
+  "features": 43776,
+  "holdout": {
+    "accuracy": 0.9854651162790697,
+    "precision": 0.9448818897637795,
+    "recall": 0.9375,
+    "f1": 0.9411764705882353,
+    "macro_f1": 0.9664422983123597,
+    "roc_auc": 0.9959986863938053,
+    "average_precision": 0.9865020622865046,
+    "confusion": [
+      [
+        897,
+        7
+      ],
+      [
+        8,
+        120
+      ]
+    ],
+    "by_class": {
+      "ham": {
+        "precision": 0.9911602209944751,
+        "recall": 0.9922566371681416,
+        "f1-score": 0.9917081260364843,
+        "support": 904.0
+      },
+      "spam": {
+        "precision": 0.9448818897637795,
+        "recall": 0.9375,
+        "f1-score": 0.9411764705882353,
+        "support": 128.0
+      },
+      "accuracy": 0.9854651162790697,
+      "macro avg": {
+        "precision": 0.9680210553791273,
+        "recall": 0.9648783185840708,
+        "f1-score": 0.9664422983123597,
+        "support": 1032.0
+      },
+      "weighted avg": {
+        "precision": 0.9854202729348539,
+        "recall": 0.9854651162790697,
+        "f1-score": 0.9854406338878643,
+        "support": 1032.0
+      }
+    },
+    "inference_seconds": 0.10733029997209087,
+    "brier": 0.009616056647785127,
+    "probability_at_boundary": 0.45905473469542574
+  },
+  "versions": {
+    "python": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  }
+}
