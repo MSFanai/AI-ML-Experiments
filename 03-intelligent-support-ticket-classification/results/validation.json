@@ -1,0 +1,578 @@
+{
+  "selected": {
+    "category": {
+      "task": "category",
+      "features": "char",
+      "model": "Linear SVM C=4",
+      "folds": [
+        0.9993536370829758,
+        0.9993203157205554,
+        0.9989653632199871
+      ],
+      "mean": 0.9992131053411727,
+      "std": 0.0001757075169243131,
+      "train_mean": 0.9999283812129347,
+      "fit_seconds": 0.5011853333174562,
+      "ms_per_message": 0.03049988786711869,
+      "bytes": 680370
+    },
+    "intent": {
+      "task": "intent",
+      "features": "char",
+      "model": "Linear SVM C=4",
+      "folds": [
+        0.9981256788319021,
+        0.9991385590684682,
+        0.9967932032739858
+      ],
+      "mean": 0.9980191470581187,
+      "std": 0.0009604461514654097,
+      "train_mean": 0.9998592307263237,
+      "fit_seconds": 0.6482410333507383,
+      "ms_per_message": 0.03083464396801049,
+      "bytes": 1500337
+    }
+  },
+  "intent_to_category": {
+    "cancel_order": "ORDER",
+    "change_order": "ORDER",
+    "change_shipping_address": "SHIPPING",
+    "check_cancellation_fee": "CANCEL",
+    "check_invoice": "INVOICE",
+    "check_payment_methods": "PAYMENT",
+    "check_refund_policy": "REFUND",
+    "complaint": "FEEDBACK",
+    "contact_customer_service": "CONTACT",
+    "contact_human_agent": "CONTACT",
+    "create_account": "ACCOUNT",
+    "delete_account": "ACCOUNT",
+    "delivery_options": "DELIVERY",
+    "delivery_period": "DELIVERY",
+    "edit_account": "ACCOUNT",
+    "get_invoice": "INVOICE",
+    "get_refund": "REFUND",
+    "newsletter_subscription": "SUBSCRIPTION",
+    "payment_issue": "PAYMENT",
+    "place_order": "ORDER",
+    "recover_password": "ACCOUNT",
+    "registration_problems": "ACCOUNT",
+    "review": "FEEDBACK",
+    "set_up_shipping_address": "SHIPPING",
+    "switch_account": "ACCOUNT",
+    "track_order": "ORDER",
+    "track_refund": "REFUND"
+  },
+  "seed": 42,
+  "settings": {
+    "category": {
+      "vectorizer": {
+        "analyzer": "char_wb",
+        "binary": false,
+        "decode_error": "strict",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 2,
+        "ngram_range": [
+          3,
+          5
+        ],
+        "norm": "l2",
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": true,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "preprocessor": "src.preprocessing.normalize",
+      "classifier": {
+        "C": 4,
+        "class_weight": null,
+        "dual": true,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 1000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "classes": [
+        "ACCOUNT",
+        "CANCEL",
+        "CONTACT",
+        "DELIVERY",
+        "FEEDBACK",
+        "INVOICE",
+        "ORDER",
+        "PAYMENT",
+        "REFUND",
+        "SHIPPING",
+        "SUBSCRIPTION"
+      ],
+      "calibration": "sigmoid"
+    },
+    "intent": {
+      "vectorizer": {
+        "analyzer": "char_wb",
+        "binary": false,
+        "decode_error": "strict",
+        "encoding": "utf-8",
+        "input": "content",
+        "lowercase": true,
+        "max_df": 1.0,
+        "max_features": null,
+        "min_df": 2,
+        "ngram_range": [
+          3,
+          5
+        ],
+        "norm": "l2",
+        "smooth_idf": true,
+        "stop_words": null,
+        "strip_accents": null,
+        "sublinear_tf": true,
+        "token_pattern": "(?u)\\b\\w\\w+\\b",
+        "tokenizer": null,
+        "use_idf": true,
+        "vocabulary": null
+      },
+      "preprocessor": "src.preprocessing.normalize",
+      "classifier": {
+        "C": 4,
+        "class_weight": null,
+        "dual": true,
+        "fit_intercept": true,
+        "intercept_scaling": 1,
+        "loss": "squared_hinge",
+        "max_iter": 1000,
+        "multi_class": "ovr",
+        "penalty": "l2",
+        "random_state": 42,
+        "tol": 0.0001,
+        "verbose": 0
+      },
+      "classes": [
+        "cancel_order",
+        "change_order",
+        "change_shipping_address",
+        "check_cancellation_fee",
+        "check_invoice",
+        "check_payment_methods",
+        "check_refund_policy",
+        "complaint",
+        "contact_customer_service",
+        "contact_human_agent",
+        "create_account",
+        "delete_account",
+        "delivery_options",
+        "delivery_period",
+        "edit_account",
+        "get_invoice",
+        "get_refund",
+        "newsletter_subscription",
+        "payment_issue",
+        "place_order",
+        "recover_password",
+        "registration_problems",
+        "review",
+        "set_up_shipping_address",
+        "switch_account",
+        "track_order",
+        "track_refund"
+      ],
+      "calibration": "sigmoid"
+    }
+  },
+  "review_validation": {
+    "threshold": 0.6,
+    "accepted": 2372,
+    "coverage": 0.9970575872215216,
+    "joint_accuracy_accepted": 1.0,
+    "inconsistent": 1
+  },
+  "refit_and_calibrate_seconds": {
+    "category": 0.8267202000133693,
+    "intent": 1.2584489999571815
+  },
+  "training_seconds": 23.071419700048864,
+  "source": {
+    "repository": "https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "revision": "430d1a89bd93bd1fa23c16f29dd53e73f0087443",
+    "file": "Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv",
+    "license": "CDLA-Sharing-1.0",
+    "sha256": "6f81102b0100b97b8468eb04368033a23206bf1fde9d53500d5806ec1001a434"
+  },
+  "versions": {
+    "python": "3.11.2",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "joblib": "1.5.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "sha256": "a6d11223c8d0ae80c15d8c03e6b3958a8350408fab76799f5b738c0f63467e8c",
+  "bytes": 973089,
+  "cv": [
+    {
+      "task": "category",
+      "features": "word",
+      "model": "Dummy",
+      "folds": [
+        0.032211387228688264,
+        0.032211387228688264,
+        0.0321596022530602
+      ],
+      "mean": 0.03219412557014558,
+      "std": 2.441167162012258e-05,
+      "train_mean": 0.032194128557108466,
+      "fit_seconds": 0.10513003333471715,
+      "ms_per_message": 0.010286122787652946,
+      "bytes": 87334
+    },
+    {
+      "task": "category",
+      "features": "word",
+      "model": "Multinomial NB",
+      "folds": [
+        0.9954077778292724,
+        0.9934117386604868,
+        0.9931602654514745
+      ],
+      "mean": 0.9939932606470779,
+      "std": 0.0010054696540274994,
+      "train_mean": 0.9970604207573643,
+      "fit_seconds": 0.11289379997955014,
+      "ms_per_message": 0.010393951500392353,
+      "bytes": 717948
+    },
+    {
+      "task": "category",
+      "features": "word",
+      "model": "Complement NB",
+      "folds": [
+        0.9950972043143609,
+        0.994689274141762,
+        0.9939590027601773
+      ],
+      "mean": 0.9945818270721,
+      "std": 0.00047083921464455796,
+      "train_mean": 0.9966471363338208,
+      "fit_seconds": 0.11288549999396007,
+      "ms_per_message": 0.010383536571867602,
+      "bytes": 746631
+    },
+    {
+      "task": "category",
+      "features": "word",
+      "model": "Logistic",
+      "folds": [
+        0.9965301732289114,
+        0.995492505926476,
+        0.9948388330108344
+      ],
+      "mean": 0.9956205040554073,
+      "std": 0.0006963933630157409,
+      "train_mean": 0.9994763133639494,
+      "fit_seconds": 0.25268800001746666,
+      "ms_per_message": 0.010409594886775153,
+      "bytes": 402634
+    },
+    {
+      "task": "category",
+      "features": "word",
+      "model": "Linear SVM C=1",
+      "folds": [
+        0.9976696175301215,
+        0.9961308067246936,
+        0.9967390963616907
+      ],
+      "mean": 0.9968465068721685,
+      "std": 0.0006327914016726716,
+      "train_mean": 0.9995094305845691,
+      "fit_seconds": 0.17374583337611207,
+      "ms_per_message": 0.010409391625035779,
+      "bytes": 402489
+    },
+    {
+      "task": "category",
+      "features": "word",
+      "model": "Linear SVM C=4",
+      "folds": [
+        0.9972340707329731,
+        0.9969491788781412,
+        0.9971926595388131
+      ],
+      "mean": 0.9971253030499758,
+      "std": 0.00012568085157456754,
+      "train_mean": 0.9997490062447806,
+      "fit_seconds": 0.20817423332482576,
+      "ms_per_message": 0.010430298561952489,
+      "bytes": 402489
+    },
+    {
+      "task": "intent",
+      "features": "word",
+      "model": "Dummy",
+      "folds": [
+        0.0029749224501999477,
+        0.0029749224501999477,
+        0.0029892685259916897
+      ],
+      "mean": 0.002979704475463862,
+      "std": 6.762804983837937e-06,
+      "train_mean": 0.0029797049579606094,
+      "fit_seconds": 0.10499563335906714,
+      "ms_per_message": 0.010293944480844345,
+      "bytes": 87845
+    },
+    {
+      "task": "intent",
+      "features": "word",
+      "model": "Multinomial NB",
+      "folds": [
+        0.9862623215986298,
+        0.9855536763717665,
+        0.9828056793733134
+      ],
+      "mean": 0.9848738924479034,
+      "std": 0.0014907880479391308,
+      "train_mean": 0.9924177184672557,
+      "fit_seconds": 0.11482993334842224,
+      "ms_per_message": 0.010515776552799866,
+      "bytes": 1636748
+    },
+    {
+      "task": "intent",
+      "features": "word",
+      "model": "Complement NB",
+      "folds": [
+        0.9743052633093179,
+        0.9742397962520256,
+        0.9735688824335462
+      ],
+      "mean": 0.9740379806649632,
+      "std": 0.0003327775502609881,
+      "train_mean": 0.9849252862404914,
+      "fit_seconds": 0.1146432333237802,
+      "ms_per_message": 0.010440306966998497,
+      "bytes": 1665431
+    },
+    {
+      "task": "intent",
+      "features": "word",
+      "model": "Logistic",
+      "folds": [
+        0.9903576231940002,
+        0.9897613526980005,
+        0.9851619170347454
+      ],
+      "mean": 0.9884269643089153,
+      "std": 0.002321534679620847,
+      "train_mean": 0.9984285753339005,
+      "fit_seconds": 0.39770593335075927,
+      "ms_per_message": 0.01051776001107429,
+      "bytes": 861385
+    },
+    {
+      "task": "intent",
+      "features": "word",
+      "model": "Linear SVM C=1",
+      "folds": [
+        0.9911615708626941,
+        0.9897190066932057,
+        0.9866193180675898
+      ],
+      "mean": 0.9891666318744966,
+      "std": 0.001895055596179351,
+      "train_mean": 0.9987751398199193,
+      "fit_seconds": 0.2409088999653856,
+      "ms_per_message": 0.01051208998601678,
+      "bytes": 861240
+    },
+    {
+      "task": "intent",
+      "features": "word",
+      "model": "Linear SVM C=4",
+      "folds": [
+        0.9905017079478516,
+        0.9901187576135173,
+        0.9860517763963769
+      ],
+      "mean": 0.9888907473192486,
+      "std": 0.002013534150910632,
+      "train_mean": 0.9995391484969606,
+      "fit_seconds": 0.30936873335546505,
+      "ms_per_message": 0.010557737585782738,
+      "bytes": 861240
+    },
+    {
+      "task": "category",
+      "features": "char",
+      "model": "Multinomial NB",
+      "folds": [
+        0.9964719401093316,
+        0.9971054025597215,
+        0.9963979124065482
+      ],
+      "mean": 0.9966584183585337,
+      "std": 0.0003175071466685577,
+      "train_mean": 0.9975516645735283,
+      "fit_seconds": 0.31938673338542384,
+      "ms_per_message": 0.030514739281731578,
+      "bytes": 1244165
+    },
+    {
+      "task": "category",
+      "features": "char",
+      "model": "Complement NB",
+      "folds": [
+        0.9889428077627502,
+        0.9902573837125014,
+        0.9879532326000089
+      ],
+      "mean": 0.9890511413584203,
+      "std": 0.0009437797106186662,
+      "train_mean": 0.9900492495241826,
+      "fit_seconds": 0.3183192666620016,
+      "ms_per_message": 0.030464900485604147,
+      "bytes": 1295424
+    },
+    {
+      "task": "category",
+      "features": "char",
+      "model": "Logistic",
+      "folds": [
+        0.9989211668798231,
+        0.9993203157205554,
+        0.9989544179538659
+      ],
+      "mean": 0.999065300184748,
+      "std": 0.0001808334429035707,
+      "train_mean": 0.999784961013528,
+      "fit_seconds": 0.8994403666583821,
+      "ms_per_message": 0.030481405947516683,
+      "bytes": 680515
+    },
+    {
+      "task": "category",
+      "features": "char",
+      "model": "Linear SVM C=1",
+      "folds": [
+        0.9991375596926931,
+        0.9993203157205554,
+        0.9989653632199871
+      ],
+      "mean": 0.9991410795444118,
+      "std": 0.0001449301243864523,
+      "train_mean": 0.9998925516827373,
+      "fit_seconds": 0.44360456670013565,
+      "ms_per_message": 0.030459580873276274,
+      "bytes": 680370
+    },
+    {
+      "task": "category",
+      "features": "char",
+      "model": "Linear SVM C=4",
+      "folds": [
+        0.9993536370829758,
+        0.9993203157205554,
+        0.9989653632199871
+      ],
+      "mean": 0.9992131053411727,
+      "std": 0.0001757075169243131,
+      "train_mean": 0.9999283812129347,
+      "fit_seconds": 0.5011853333174562,
+      "ms_per_message": 0.03049988786711869,
+      "bytes": 680370
+    },
+    {
+      "task": "intent",
+      "features": "char",
+      "model": "Multinomial NB",
+      "folds": [
+        0.9922502700117565,
+        0.9945828658741444,
+        0.9894765981400665
+      ],
+      "mean": 0.9921032446753224,
+      "std": 0.002087215829789578,
+      "train_mean": 0.9949498781599879,
+      "fit_seconds": 0.3279853667287777,
+      "ms_per_message": 0.03100191336660378,
+      "bytes": 2885397
+    },
+    {
+      "task": "intent",
+      "features": "char",
+      "model": "Complement NB",
+      "folds": [
+        0.9325170652216047,
+        0.9391190794058883,
+        0.9357206902573466
+      ],
+      "mean": 0.93578561162828,
+      "std": 0.0026956519199967765,
+      "train_mean": 0.9465332519808641,
+      "fit_seconds": 0.32362720001644146,
+      "ms_per_message": 0.030829492565542082,
+      "bytes": 2936656
+    },
+    {
+      "task": "intent",
+      "features": "char",
+      "model": "Logistic",
+      "folds": [
+        0.9964668680413395,
+        0.9978363070382072,
+        0.9955414251821358
+      ],
+      "mean": 0.9966148667538942,
+      "std": 0.0009427082961764348,
+      "train_mean": 0.9993928719861515,
+      "fit_seconds": 1.6063532333743449,
+      "ms_per_message": 0.030902824500697854,
+      "bytes": 1500482
+    },
+    {
+      "task": "intent",
+      "features": "char",
+      "model": "Linear SVM C=1",
+      "folds": [
+        0.998236553243805,
+        0.9984962080371554,
+        0.9958244129775722
+      ],
+      "mean": 0.9975190580861776,
+      "std": 0.0012029745594476827,
+      "train_mean": 0.9997068443058401,
+      "fit_seconds": 0.5775149667169899,
+      "ms_per_message": 0.03080706475562366,
+      "bytes": 1500337
+    },
+    {
+      "task": "intent",
+      "features": "char",
+      "model": "Linear SVM C=4",
+      "folds": [
+        0.9981256788319021,
+        0.9991385590684682,
+        0.9967932032739858
+      ],
+      "mean": 0.9980191470581187,
+      "std": 0.0009604461514654097,
+      "train_mean": 0.9998592307263237,
+      "fit_seconds": 0.6482410333507383,
+      "ms_per_message": 0.03083464396801049,
+      "bytes": 1500337
+    }
+  ]
+}
