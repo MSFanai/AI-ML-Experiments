@@ -1,0 +1,55 @@
+# Virtual environment
+.venv/
+venv/
+
+# Private instructions
+AGENTS.md
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Dataset files
+data/*.csv
+data/*.zip
+data/raw/
+data/processed/
+
+# Trained models
+*.pkl
+*.joblib
+models/*.sha256
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local downloads, binary exports and temporary files
+Data_for_UCI_named*.csv
+electrical+grid+stability+simulated+data.zip
+*.pickle
+*.tmp
+*.temp
+*.bak
+~$*
+*~
+.tmp/
+.cache/
+.ipython/
