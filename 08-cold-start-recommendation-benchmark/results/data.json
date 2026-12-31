@@ -1,0 +1,902 @@
+{
+  "seed": 42,
+  "k": 10,
+  "audit": {
+    "ratings": 100000,
+    "users": 943,
+    "movies": 1682,
+    "rated_movies": 1682,
+    "zero_genre": 0,
+    "unknown_flag": 2,
+    "no_known_genre": 2,
+    "repeated_titles": 18,
+    "extra_title_rows": 18
+  },
+  "protocol": {
+    "relevance": "held-out stars >= 4, binary gain, log2 discount",
+    "users": "User holdout. Query after five in-catalog slots. Mask visible prefix only.",
+    "movies": "Movie holdout. Five training ratings required. Rank only the stage pool.",
+    "coverage": "distinct recommended IDs / full stage catalog",
+    "validation": "Mean macro NDCG across nonzero budgets or full validation movie pool",
+    "uncertainty": "95% paired percentile interval, 5000 user resamples",
+    "user_weights": [
+      "popularity",
+      "content",
+      "cf"
+    ],
+    "user_grid": "neighbors, weights",
+    "movie_grid": "content weight, null for tied scores",
+    "cf_shrinkage": 10,
+    "genre_smoothing": 20
+  },
+  "versions": {
+    "python": "3.11.2",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.3",
+    "certifi": "2026.11.20",
+    "pyparsing": "3.2.3",
+    "pytest": "8.4.1",
+    "ipykernel": "6.29.5",
+    "nbconvert": "7.16.6"
+  },
+  "users": {
+    "split": {
+      "train": 755,
+      "validation": 94,
+      "test": 94,
+      "training_ratings": 79039
+    },
+    "grid": {
+      "popularity": [
+        0,
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "content": [
+        0,
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "cf_20": [
+        20,
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "cf_80": [
+        80,
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "cf_200": [
+        200,
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "hybrid_20_balanced": [
+        20,
+        [
+          0.4,
+          0.2,
+          0.4
+        ]
+      ],
+      "hybrid_20_popular": [
+        20,
+        [
+          0.6,
+          0.1,
+          0.3
+        ]
+      ],
+      "hybrid_20_social": [
+        20,
+        [
+          0.2,
+          0.1,
+          0.7
+        ]
+      ],
+      "hybrid_80_balanced": [
+        80,
+        [
+          0.4,
+          0.2,
+          0.4
+        ]
+      ],
+      "hybrid_80_popular": [
+        80,
+        [
+          0.6,
+          0.1,
+          0.3
+        ]
+      ],
+      "hybrid_80_social": [
+        80,
+        [
+          0.2,
+          0.1,
+          0.7
+        ]
+      ],
+      "hybrid_200_balanced": [
+        200,
+        [
+          0.4,
+          0.2,
+          0.4
+        ]
+      ],
+      "hybrid_200_popular": [
+        200,
+        [
+          0.6,
+          0.1,
+          0.3
+        ]
+      ],
+      "hybrid_200_social": [
+        200,
+        [
+          0.2,
+          0.1,
+          0.7
+        ]
+      ]
+    },
+    "comparison": "popularity",
+    "test": {
+      "0": {
+        "popularity": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "content": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "cf_20": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "cf_80": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "cf_200": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_20_balanced": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_20_popular": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_20_social": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_80_balanced": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_80_popular": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_80_social": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_200_balanced": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_200_popular": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "hybrid_200_social": {
+          "ndcg": 0.37076882407443723,
+          "recall": 0.07240342178477308,
+          "precision": 0.3500000000000002,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006045949214026602
+        },
+        "random": {
+          "ndcg": 0.040796083107144686,
+          "recall": 0.005826004808042798,
+          "precision": 0.04361702127659576,
+          "hit_rate": 0.3191489361702128,
+          "coverage": 0.43047158403869407
+        }
+      },
+      "1": {
+        "popularity": {
+          "ndcg": 0.3765227795225577,
+          "recall": 0.07328079048813978,
+          "precision": 0.3574468085106385,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.006650544135429262
+        },
+        "content": {
+          "ndcg": 0.14577594870700658,
+          "recall": 0.025976284238595264,
+          "precision": 0.14042553191489354,
+          "hit_rate": 0.5212765957446809,
+          "coverage": 0.1275695284159613
+        },
+        "cf_20": {
+          "ndcg": 0.20773378252466115,
+          "recall": 0.053462860035209524,
+          "precision": 0.1957446808510639,
+          "hit_rate": 0.6702127659574468,
+          "coverage": 0.08524788391777509
+        },
+        "cf_80": {
+          "ndcg": 0.23995251808966514,
+          "recall": 0.06295632262738576,
+          "precision": 0.2361702127659576,
+          "hit_rate": 0.7340425531914894,
+          "coverage": 0.06469165659008465
+        },
+        "cf_200": {
+          "ndcg": 0.25280182993369155,
+          "recall": 0.06504417540708783,
+          "precision": 0.2489361702127661,
+          "hit_rate": 0.7872340425531915,
+          "coverage": 0.0592503022974607
+        },
+        "hybrid_20_balanced": {
+          "ndcg": 0.23459150307804125,
+          "recall": 0.05239049361514631,
+          "precision": 0.22127659574468098,
+          "hit_rate": 0.6914893617021277,
+          "coverage": 0.08706166868198308
+        },
+        "hybrid_20_popular": {
+          "ndcg": 0.24567074863403862,
+          "recall": 0.05328534400064609,
+          "precision": 0.23723404255319164,
+          "hit_rate": 0.7127659574468085,
+          "coverage": 0.06348246674727932
+        },
+        "hybrid_20_social": {
+          "ndcg": 0.22912944840385235,
+          "recall": 0.05269584281548807,
+          "precision": 0.21382978723404264,
+          "hit_rate": 0.6914893617021277,
+          "coverage": 0.09915356711003627
+        },
+        "hybrid_80_balanced": {
+          "ndcg": 0.24590512641687576,
+          "recall": 0.05612201813298031,
+          "precision": 0.2351063829787235,
+          "hit_rate": 0.7021276595744681,
+          "coverage": 0.08464328899637243
+        },
+        "hybrid_80_popular": {
+          "ndcg": 0.2562958728455601,
+          "recall": 0.05895414972289033,
+          "precision": 0.24361702127659593,
+          "hit_rate": 0.7553191489361702,
+          "coverage": 0.06892382103990327
+        },
+        "hybrid_80_social": {
+          "ndcg": 0.2523093969016152,
+          "recall": 0.05878618768228337,
+          "precision": 0.24042553191489374,
+          "hit_rate": 0.7446808510638298,
+          "coverage": 0.08101571946795647
+        },
+        "hybrid_200_balanced": {
+          "ndcg": 0.2740599976330079,
+          "recall": 0.05836085906765897,
+          "precision": 0.26489361702127656,
+          "hit_rate": 0.7659574468085106,
+          "coverage": 0.08343409915356712
+        },
+        "hybrid_200_popular": {
+          "ndcg": 0.30598999757037876,
+          "recall": 0.06508108150319747,
+          "precision": 0.29680851063829805,
+          "hit_rate": 0.8404255319148937,
+          "coverage": 0.06711003627569528
+        },
+        "hybrid_200_social": {
+          "ndcg": 0.2862630972977813,
+          "recall": 0.06108084801919897,
+          "precision": 0.2765957446808512,
+          "hit_rate": 0.8085106382978723,
+          "coverage": 0.0773881499395405
+        },
+        "random": {
+          "ndcg": 0.04094052935066078,
+          "recall": 0.005826004808042798,
+          "precision": 0.04361702127659576,
+          "hit_rate": 0.3191489361702128,
+          "coverage": 0.43047158403869407
+        }
+      },
+      "3": {
+        "popularity": {
+          "ndcg": 0.38666270244365963,
+          "recall": 0.07690907612155001,
+          "precision": 0.36702127659574474,
+          "hit_rate": 0.8723404255319149,
+          "coverage": 0.007255139056831923
+        },
+        "content": {
+          "ndcg": 0.09144671219922774,
+          "recall": 0.0194351003341857,
+          "precision": 0.0904255319148936,
+          "hit_rate": 0.4787234042553192,
+          "coverage": 0.20193470374848851
+        },
+        "cf_20": {
+          "ndcg": 0.20025899476990552,
+          "recall": 0.06253520328903703,
+          "precision": 0.18936170212765957,
+          "hit_rate": 0.723404255319149,
+          "coverage": 0.1336154776299879
+        },
+        "cf_80": {
+          "ndcg": 0.22624714412127617,
+          "recall": 0.06988743622788175,
+          "precision": 0.223404255319149,
+          "hit_rate": 0.7340425531914894,
+          "coverage": 0.11003627569528417
+        },
+        "cf_200": {
+          "ndcg": 0.2600740006008966,
+          "recall": 0.08099826617058012,
+          "precision": 0.2574468085106384,
+          "hit_rate": 0.776595744680851,
+          "coverage": 0.10882708585247884
+        },
+        "hybrid_20_balanced": {
+          "ndcg": 0.23214338393297765,
+          "recall": 0.057823404438126766,
+          "precision": 0.223404255319149,
+          "hit_rate": 0.7659574468085106,
+          "coverage": 0.12454655380894801
+        },
+        "hybrid_20_popular": {
+          "ndcg": 0.2518833674588741,
+          "recall": 0.06481514725122589,
+          "precision": 0.24148936170212776,
+          "hit_rate": 0.7872340425531915,
+          "coverage": 0.094316807738815
+        },
+        "hybrid_20_social": {
+          "ndcg": 0.23527325522247283,
+          "recall": 0.05971731577039515,
+          "precision": 0.22872340425531926,
+          "hit_rate": 0.7659574468085106,
+          "coverage": 0.12636033857315598
+        },
+        "hybrid_80_balanced": {
+          "ndcg": 0.27709405324572395,
+          "recall": 0.06154355204348605,
+          "precision": 0.25744680851063834,
+          "hit_rate": 0.7978723404255319,
+          "coverage": 0.11003627569528417
+        },
+        "hybrid_80_popular": {
+          "ndcg": 0.3060836750405602,
+          "recall": 0.06926580632676113,
+          "precision": 0.2872340425531917,
+          "hit_rate": 0.8191489361702128,
+          "coverage": 0.07920193470374849
+        },
+        "hybrid_80_social": {
+          "ndcg": 0.2664140997994023,
+          "recall": 0.06577317469935048,
+          "precision": 0.25638297872340426,
+          "hit_rate": 0.7553191489361702,
+          "coverage": 0.11124546553808948
+        },
+        "hybrid_200_balanced": {
+          "ndcg": 0.28787211300237847,
+          "recall": 0.062223037054074025,
+          "precision": 0.2680851063829788,
+          "hit_rate": 0.8085106382978723,
+          "coverage": 0.10217654171704958
+        },
+        "hybrid_200_popular": {
+          "ndcg": 0.3349424106231719,
+          "recall": 0.06741561865780549,
+          "precision": 0.3170212765957447,
+          "hit_rate": 0.8297872340425532,
+          "coverage": 0.07376058041112454
+        },
+        "hybrid_200_social": {
+          "ndcg": 0.3099679666304067,
+          "recall": 0.06976934952503072,
+          "precision": 0.29148936170212775,
+          "hit_rate": 0.851063829787234,
+          "coverage": 0.10701330108827085
+        },
+        "random": {
+          "ndcg": 0.04094052935066078,
+          "recall": 0.005826004808042798,
+          "precision": 0.04361702127659576,
+          "hit_rate": 0.3191489361702128,
+          "coverage": 0.43047158403869407
+        }
+      },
+      "5": {
+        "popularity": {
+          "ndcg": 0.39772843084014636,
+          "recall": 0.07838104608774339,
+          "precision": 0.3776595744680852,
+          "hit_rate": 0.8723404255319149,
+          "coverage": 0.007859733978234583
+        },
+        "content": {
+          "ndcg": 0.09478365185364708,
+          "recall": 0.02186554538531963,
+          "precision": 0.0904255319148936,
+          "hit_rate": 0.4787234042553192,
+          "coverage": 0.20556227327690446
+        },
+        "cf_20": {
+          "ndcg": 0.24873508676290218,
+          "recall": 0.07143579541381978,
+          "precision": 0.23085106382978718,
+          "hit_rate": 0.7553191489361702,
+          "coverage": 0.14328899637243048
+        },
+        "cf_80": {
+          "ndcg": 0.2705146978420083,
+          "recall": 0.08181916033093145,
+          "precision": 0.2606382978723404,
+          "hit_rate": 0.8085106382978723,
+          "coverage": 0.12031438935912939
+        },
+        "cf_200": {
+          "ndcg": 0.32157194002070505,
+          "recall": 0.09287038240864644,
+          "precision": 0.3,
+          "hit_rate": 0.8617021276595744,
+          "coverage": 0.11910519951632406
+        },
+        "hybrid_20_balanced": {
+          "ndcg": 0.2844731328245153,
+          "recall": 0.07408925090066855,
+          "precision": 0.2702127659574469,
+          "hit_rate": 0.8191489361702128,
+          "coverage": 0.1124546553808948
+        },
+        "hybrid_20_popular": {
+          "ndcg": 0.3070245201376927,
+          "recall": 0.08108381362762643,
+          "precision": 0.29255319148936176,
+          "hit_rate": 0.8085106382978723,
+          "coverage": 0.0773881499395405
+        },
+        "hybrid_20_social": {
+          "ndcg": 0.2892205615114851,
+          "recall": 0.08032141532962792,
+          "precision": 0.2787234042553192,
+          "hit_rate": 0.8404255319148937,
+          "coverage": 0.11729141475211609
+        },
+        "hybrid_80_balanced": {
+          "ndcg": 0.30082808721303217,
+          "recall": 0.07327224641467607,
+          "precision": 0.28936170212765966,
+          "hit_rate": 0.851063829787234,
+          "coverage": 0.10459492140266022
+        },
+        "hybrid_80_popular": {
+          "ndcg": 0.34132438387641467,
+          "recall": 0.08101084650590189,
+          "precision": 0.3329787234042555,
+          "hit_rate": 0.8723404255319149,
+          "coverage": 0.07315598548972188
+        },
+        "hybrid_80_social": {
+          "ndcg": 0.2913030223999243,
+          "recall": 0.07648979828225756,
+          "precision": 0.2840425531914894,
+          "hit_rate": 0.8297872340425532,
+          "coverage": 0.11305925030229746
+        },
+        "hybrid_200_balanced": {
+          "ndcg": 0.3119537178138317,
+          "recall": 0.0668526236916352,
+          "precision": 0.2914893617021278,
+          "hit_rate": 0.8404255319148937,
+          "coverage": 0.10157194679564692
+        },
+        "hybrid_200_popular": {
+          "ndcg": 0.35760204161262293,
+          "recall": 0.07769857979638972,
+          "precision": 0.33936170212765954,
+          "hit_rate": 0.8723404255319149,
+          "coverage": 0.07073760580411124
+        },
+        "hybrid_200_social": {
+          "ndcg": 0.3255448021572907,
+          "recall": 0.0806772579403812,
+          "precision": 0.3148936170212768,
+          "hit_rate": 0.8723404255319149,
+          "coverage": 0.11608222490931076
+        },
+        "random": {
+          "ndcg": 0.04094052935066078,
+          "recall": 0.005826004808042798,
+          "precision": 0.04361702127659576,
+          "hit_rate": 0.3191489361702128,
+          "coverage": 0.43047158403869407
+        }
+      }
+    },
+    "differences": {
+      "0": {
+        "delta": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "1": {
+        "delta": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "3": {
+        "delta": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "5": {
+        "delta": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "validation_support": {
+      "total": 94,
+      "unseen_interactions": 21,
+      "in_catalog": 10755,
+      "short_history": 0,
+      "no_positive": 0,
+      "few_candidates": 0,
+      "tied_timestamps": 94,
+      "eligible": 94,
+      "excluded": 0,
+      "relevant_items": 5386,
+      "catalog": 1654,
+      "candidates": {
+        "0": 1654,
+        "1": 1653,
+        "3": 1651,
+        "5": 1649
+      }
+    },
+    "validation_ndcg": {
+      "1": {
+        "popularity": 0.3448335666902489,
+        "content": 0.135373986654632,
+        "cf_20": 0.19241752242086513,
+        "cf_80": 0.22142321025839976,
+        "cf_200": 0.23049959835693026,
+        "hybrid_20_balanced": 0.24619549691349302,
+        "hybrid_20_popular": 0.25455030237678516,
+        "hybrid_20_social": 0.24328574665919417,
+        "hybrid_80_balanced": 0.2624306042838015,
+        "hybrid_80_popular": 0.27228146963875693,
+        "hybrid_80_social": 0.2596654657880544,
+        "hybrid_200_balanced": 0.283469765508718,
+        "hybrid_200_popular": 0.30148775361421626,
+        "hybrid_200_social": 0.2838729388645957,
+        "random": 0.03396971364701513
+      },
+      "3": {
+        "popularity": 0.3561194236568538,
+        "content": 0.08474362516350237,
+        "cf_20": 0.20783767305649029,
+        "cf_80": 0.234710561426287,
+        "cf_200": 0.2490359195016499,
+        "hybrid_20_balanced": 0.2222132461196977,
+        "hybrid_20_popular": 0.2425844465097244,
+        "hybrid_20_social": 0.2166114509753751,
+        "hybrid_80_balanced": 0.2475983428480601,
+        "hybrid_80_popular": 0.2706264678786401,
+        "hybrid_80_social": 0.24160423072994797,
+        "hybrid_200_balanced": 0.26300828429691736,
+        "hybrid_200_popular": 0.277819663561103,
+        "hybrid_200_social": 0.2646657083441697,
+        "random": 0.03396971364701513
+      },
+      "5": {
+        "popularity": 0.3629245223936991,
+        "content": 0.09274754442914693,
+        "cf_20": 0.2648864968671137,
+        "cf_80": 0.2814060386443444,
+        "cf_200": 0.3113627908190437,
+        "hybrid_20_balanced": 0.26598040182239496,
+        "hybrid_20_popular": 0.2820807470400232,
+        "hybrid_20_social": 0.2633484290743577,
+        "hybrid_80_balanced": 0.27426054230962454,
+        "hybrid_80_popular": 0.2956526925033319,
+        "hybrid_80_social": 0.2719225391467137,
+        "hybrid_200_balanced": 0.2770656534284682,
+        "hybrid_200_popular": 0.29130528598353517,
+        "hybrid_200_social": 0.28466023105449256,
+        "random": 0.03396971364701513
+      }
+    },
+    "selection_scores": {
+      "popularity": 0.3546258375802673,
+      "content": 0.10428838541576042,
+      "cf_20": 0.22171389744815637,
+      "cf_80": 0.24584660344301038,
+      "cf_200": 0.26363276955920795,
+      "hybrid_20_balanced": 0.24479638161852857,
+      "hybrid_20_popular": 0.2597384986421776,
+      "hybrid_20_social": 0.2410818755696423,
+      "hybrid_80_balanced": 0.2614298298138287,
+      "hybrid_80_popular": 0.2795202100069097,
+      "hybrid_80_social": 0.257730745221572,
+      "hybrid_200_balanced": 0.2745145677447012,
+      "hybrid_200_popular": 0.2902042343862848,
+      "hybrid_200_social": 0.277732959421086,
+      "random": 0.03396971364701513
+    },
+    "selected": "popularity",
+    "selection_rule": "first maximum",
+    "test_support": {
+      "total": 94,
+      "unseen_interactions": 8,
+      "in_catalog": 10177,
+      "short_history": 0,
+      "no_positive": 0,
+      "few_candidates": 0,
+      "tied_timestamps": 94,
+      "eligible": 94,
+      "excluded": 0,
+      "relevant_items": 5808,
+      "catalog": 1654,
+      "candidates": {
+        "0": 1654,
+        "1": 1653,
+        "3": 1651,
+        "5": 1649
+      }
+    },
+    "secondary": {
+      "selected_1_minus_zero": {
+        "delta": 0.0057539554481205275,
+        "lower": 0.0022447994574462194,
+        "upper": 0.010071398097863699
+      },
+      "selected_3_minus_zero": {
+        "delta": 0.01589387836922251,
+        "lower": 0.009534263898867289,
+        "upper": 0.022674401449308573
+      },
+      "selected_5_minus_zero": {
+        "delta": 0.026959606765709288,
+        "lower": 0.01903326737485958,
+        "upper": 0.03569100800719639
+      }
+    }
+  },
+  "movies": {
+    "split": {
+      "train": 1346,
+      "validation": 168,
+      "test": 168,
+      "training_ratings": 81773
+    },
+    "grid": {
+      "popularity": null,
+      "cf": null,
+      "genre_prior": 0,
+      "content": 1,
+      "blend_25": 0.25,
+      "blend_50": 0.5,
+      "blend_75": 0.75
+    },
+    "comparison": "genre_prior",
+    "test": {
+      "all": {
+        "popularity": {
+          "ndcg": 0.030473599666369287,
+          "recall": 0.037240532858815865,
+          "precision": 0.028752886836027773,
+          "hit_rate": 0.21824480369515012,
+          "coverage": 0.05952380952380952
+        },
+        "cf": {
+          "ndcg": 0.030473599666369287,
+          "recall": 0.037240532858815865,
+          "precision": 0.028752886836027773,
+          "hit_rate": 0.21824480369515012,
+          "coverage": 0.05952380952380952
+        },
+        "genre_prior": {
+          "ndcg": 0.09821427557030288,
+          "recall": 0.13132354432932966,
+          "precision": 0.07251732101616667,
+          "hit_rate": 0.4815242494226328,
+          "coverage": 0.05952380952380952
+        },
+        "content": {
+          "ndcg": 0.06501687615459875,
+          "recall": 0.08650645608243954,
+          "precision": 0.04330254041570454,
+          "hit_rate": 0.3187066974595843,
+          "coverage": 0.7440476190476191
+        },
+        "blend_25": {
+          "ndcg": 0.11359350812391622,
+          "recall": 0.1283468610730705,
+          "precision": 0.06836027713625907,
+          "hit_rate": 0.48498845265588914,
+          "coverage": 0.17261904761904762
+        },
+        "blend_50": {
+          "ndcg": 0.08495182793056782,
+          "recall": 0.10333346009256192,
+          "precision": 0.05542725173210191,
+          "hit_rate": 0.4064665127020785,
+          "coverage": 0.4523809523809524
+        },
+        "blend_75": {
+          "ndcg": 0.07649728286726896,
+          "recall": 0.09462908763902957,
+          "precision": 0.050115473441108754,
+          "hit_rate": 0.3579676674364896,
+          "coverage": 0.6309523809523809
+        },
+        "random": {
+          "ndcg": 0.05055218974200663,
+          "recall": 0.06569829365537916,
+          "precision": 0.03279445727482689,
+          "hit_rate": 0.2690531177829099,
+          "coverage": 1.0
+        }
+      }
+    },
+    "differences": {
+      "all": {
+        "delta": -0.03319739941570393,
+        "lower": -0.04460096811667441,
+        "upper": -0.02191356289352331
+      }
+    },
+    "validation_support": {
+      "total": 943,
+      "held_interactions": 9526,
+      "short_history": 0,
+      "no_positive": 66,
+      "few_candidates": 0,
+      "eligible": 877,
+      "excluded": 66,
+      "relevant_items": 5256,
+      "catalog": 168,
+      "candidates": {
+        "all": 168
+      }
+    },
+    "validation_ndcg": {
+      "all": {
+        "popularity": 0.013515831156590533,
+        "cf": 0.013515831156590533,
+        "genre_prior": 0.022149068025377288,
+        "content": 0.07564189867369084,
+        "blend_25": 0.02465447413907462,
+        "blend_50": 0.054351346578875255,
+        "blend_75": 0.07481163533829187,
+        "random": 0.05194634162855618
+      }
+    },
+    "selection_scores": {
+      "popularity": 0.013515831156590533,
+      "cf": 0.013515831156590533,
+      "genre_prior": 0.022149068025377288,
+      "content": 0.07564189867369084,
+      "blend_25": 0.02465447413907462,
+      "blend_50": 0.054351346578875255,
+      "blend_75": 0.07481163533829187,
+      "random": 0.05194634162855618
+    },
+    "selected": "content",
+    "selection_rule": "first maximum",
+    "test_support": {
+      "total": 943,
+      "held_interactions": 8701,
+      "short_history": 0,
+      "no_positive": 77,
+      "few_candidates": 0,
+      "eligible": 866,
+      "excluded": 77,
+      "relevant_items": 4516,
+      "catalog": 168,
+      "candidates": {
+        "all": 168
+      }
+    },
+    "secondary": {
+      "selected_minus_popularity": {
+        "delta": 0.0345432764882295,
+        "lower": 0.025753987230657582,
+        "upper": 0.04313440546680528
+      },
+      "selected_minus_random": {
+        "delta": 0.014464686412592116,
+        "lower": 0.0036095606862928935,
+        "upper": 0.025376500849003635
+      }
+    }
+  },
+  "source": {
+    "dataset": "MovieLens 100K",
+    "url": "https://files.grouplens.org/datasets/movielens/ml-100k.zip",
+    "publisher_md5": "0e33842e24a9c977be4e0107933c0723",
+    "checksum_url": "https://files.grouplens.org/datasets/movielens/ml-100k.zip.md5",
+    "observed_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+    "citation": "https://doi.org/10.1145/2827872"
+  }
+}
